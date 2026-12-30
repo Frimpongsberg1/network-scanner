@@ -25,6 +25,13 @@ Option	Meaning	Default
 
 Reports are saved in the folder you run the script from. Open network_dashboard.html in a browser to view the dashboard.
 
+## Window interface
+
+Keep both Python files in the same folder, then run:
+
+```
+python scanner_gui.py
+```
 How the grade works
 
 Each session starts at 100 points.
